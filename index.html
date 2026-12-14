@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI Kit - Rescate y Adopción Animal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="contenedor">
+    <header class="seccion">
+      <h1 class="seccion__titulo">Design System / UI Kit - Rescates y Adopciones</h1>
+      <p class="card__descripcion">
+        Biblioteca de componentes visuales reutilizables en CSS3 puro para gestionar casos de rescate y procesos de adopción.
+      </p>
+    </header>
+
+    <section class="seccion" aria-labelledby="titulo-botones">
+      <h2 id="titulo-botones" class="seccion__titulo">Botones</h2>
+      <div class="grupo-acciones">
+        <button type="button" class="btn btn--primario">Registrar Adopción</button>
+        <button type="button" class="btn btn--secundario">Ver Expediente</button>
+        <button type="button" class="btn btn--peligro">Reportar Emergencia</button>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-badges">
+      <h2 id="titulo-badges" class="seccion__titulo">Badges de Urgencia y Estado</h2>
+      <div class="grupo-acciones">
+        <span class="badge badge--alta">Urgencia Alta</span>
+        <span class="badge badge--media">Urgencia Media</span>
+        <span class="badge badge--baja">Listo para Adopción</span>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-formularios">
+      <h2 id="titulo-formularios" class="seccion__titulo">Formulario de Búsqueda y Filtro</h2>
+      <form class="formulario-grid">
+        <div class="campo">
+          <label for="nombre-animal" class="campo__etiqueta">Nombre o código del caso</label>
+          <input
+            id="nombre-animal"
+            type="text"
+            class="campo__control"
+            placeholder="Ej. Luna / RES-014"
+          />
+        </div>
+
+        <div class="campo">
+          <label for="nivel-urgencia" class="campo__etiqueta">Nivel de urgencia</label>
+          <select id="nivel-urgencia" class="campo__control">
+            <option value="">Seleccione una opción</option>
+            <option value="alta">Alta (atención inmediata)</option>
+            <option value="media">Media (seguimiento veterinario)</option>
+            <option value="baja">Baja (apto para adopción)</option>
+          </select>
+        </div>
+      </form>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-cards">
+      <h2 id="titulo-cards" class="seccion__titulo">Tarjetas de Casos</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <div>
+            <div class="card__cabecera">
+              <h3 class="card__titulo">Rocky</h3>
+              <span class="badge badge--alta">Urgencia Alta</span>
+            </div>
+            <p class="card__meta">Canino · Macho · ~2 años</p>
+            <p class="card__descripcion">
+              Rescatado en vía principal con lesión leve en pata trasera. Requiere evaluación veterinaria hoy.
+            </p>
+          </div>
+          <div class="grupo-acciones">
+            <button type="button" class="btn btn--primario">Asignar Veterinario</button>
+            <button type="button" class="btn btn--peligro">Marcar Crítico</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card__cabecera">
+              <h3 class="card__titulo">Mía</h3>
+              <span class="badge badge--media">Urgencia Media</span>
+            </div>
+            <p class="card__meta">Felino · Hembra · ~8 meses</p>
+            <p class="card__descripcion">
+              En hogar temporal con desparasitación inicial. Pendiente control de seguimiento en 5 días.
+            </p>
+          </div>
+          <div class="grupo-acciones">
+            <button type="button" class="btn btn--secundario">Ver Historial</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card__cabecera">
+              <h3 class="card__titulo">Canela</h3>
+              <span class="badge badge--baja">Urgencia Baja</span>
+            </div>
+            <p class="card__meta">Canino · Hembra · ~3 años</p>
+            <p class="card__descripcion">
+              Vacunada, esterilizada y de carácter dócil. Disponible para iniciar proceso de adopción responsable.
+            </p>
+          </div>
+          <div class="grupo-acciones">
+            <button type="button" class="btn btn--primario">Solicitar Adopción</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

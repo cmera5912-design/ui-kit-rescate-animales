@@ -1,0 +1,248 @@
+/* =========================================
+   1. CONFIGURACIÓN DEL DESIGN SYSTEM (:root)
+   ========================================= */
+:root {
+  /* Paleta corporativa */
+  --color-primario: #1b6b5a;
+  --color-primario-oscuro: #134e42;
+  --color-secundario: #e07a5f;
+  --color-secundario-oscuro: #c25e44;
+
+  /* Estados y alertas */
+  --color-exito: #2e7d32;
+  --color-error: #c62828;
+  --color-advertencia: #ef6c00;
+
+  /* Neutros y superficies */
+  --color-fondo: #f6f8f7;
+  --color-superficie: #ffffff;
+  --color-texto: #1f2933;
+  --color-texto-muted: #52606d;
+  --color-borde: #cbd2d9;
+
+  /* Tipografía y geometría */
+  --fuente-base: 'Segoe UI', Roboto, Arial, sans-serif;
+  --radio-borde: 10px;
+  --sombra-card: 0 6px 18px rgba(15, 23, 42, 0.08);
+  --transicion: all 0.2s ease;
+}
+
+/* Regla general del modelo de cajas */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: var(--fuente-base);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.seccion {
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-borde);
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.seccion__titulo {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+}
+
+/* =========================================
+   2. BOTONES
+   ========================================= */
+.grupo-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transicion);
+}
+
+.btn:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+.btn--primario {
+  background-color: var(--color-primario);
+  color: #ffffff;
+}
+
+.btn--primario:hover {
+  background-color: var(--color-primario-oscuro);
+}
+
+.btn--secundario {
+  background-color: transparent;
+  color: var(--color-primario);
+  border-color: var(--color-primario);
+}
+
+.btn--secundario:hover {
+  background-color: rgba(27, 107, 90, 0.1);
+}
+
+.btn--peligro {
+  background-color: var(--color-error);
+  color: #ffffff;
+}
+
+.btn--peligro:hover {
+  background-color: #9e1b1b;
+}
+
+/* =========================================
+   3. FORMULARIOS (INPUT Y SELECT)
+   ========================================= */
+.formulario-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo__etiqueta {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.campo__control {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--color-texto);
+  background-color: var(--color-superficie);
+  border: 1.5px solid var(--color-borde);
+  border-radius: 8px;
+  transition: var(--transicion);
+}
+
+.campo__control:hover {
+  border-color: var(--color-primario);
+}
+
+.campo__control:focus {
+  outline: none;
+  border-color: var(--color-primario);
+  box-shadow: 0 0 0 3px rgba(27, 107, 90, 0.2);
+}
+
+/* =========================================
+   4. ALERTAS / BADGES
+   ========================================= */
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badge--alta {
+  background-color: rgba(198, 40, 40, 0.14);
+  color: var(--color-error);
+  border: 1px solid rgba(198, 40, 40, 0.35);
+}
+
+.badge--media {
+  background-color: rgba(239, 108, 0, 0.15);
+  color: var(--color-advertencia);
+  border: 1px solid rgba(239, 108, 0, 0.35);
+}
+
+.badge--baja {
+  background-color: rgba(46, 125, 50, 0.14);
+  color: var(--color-exito);
+  border: 1px solid rgba(46, 125, 50, 0.35);
+}
+
+/* =========================================
+   5. TARJETAS (CARDS) Y DISEÑO ADAPTABLE
+   ========================================= */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-borde);
+  padding: 18px;
+  box-shadow: var(--sombra-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.card__cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.card__titulo {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.card__meta {
+  margin: 4px 0 0;
+  font-size: 0.88rem;
+  color: var(--color-texto-muted);
+}
+
+.card__descripcion {
+  margin: 0;
+  font-size: 0.94rem;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 14px;
+  }
+
+  .grupo-acciones .btn {
+    width: 100%;
+  }
+}

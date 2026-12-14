@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reportar Caso - Sistema de Rescate</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <header class="barra-superior">
+    <div><strong>Sistema de Rescate</strong></div>
+    <nav class="navegacion">
+      <a href="dashboard.html" class="btn btn--secundario">Dashboard</a>
+      <a href="reportar.html" class="btn btn--primario">Reportar</a>
+      <a href="rescates.html" class="btn btn--secundario">Rescates</a>
+    </nav>
+  </header>
+
+  <main class="contenedor-principal">
+    <h1>Reportar caso de rescate</h1>
+    <article class="card">
+      <form class="grid-formulario">
+        <div class="campo">
+          <label class="campo__etiqueta" for="tipo-animal">Tipo de animal</label>
+          <input class="campo__control" id="tipo-animal" type="text" placeholder="Ej. Perro, gato, ave">
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="prioridad">Prioridad</label>
+          <select class="campo__control" id="prioridad">
+            <option value="alta">Alta</option>
+            <option value="media">Media</option>
+            <option value="baja">Baja</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="ubicacion">Ubicación / Sector</label>
+          <input class="campo__control" id="ubicacion" type="text" placeholder="Sector o referencia">
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="contacto">Contacto</label>
+          <input class="campo__control" id="contacto" type="text" placeholder="Teléfono de quien reporta">
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="descripcion">Descripción del caso</label>
+          <input class="campo__control" id="descripcion" type="text" placeholder="Describe el estado o situación">
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta">&nbsp;</label>
+          <button type="submit" class="btn btn--primario">Enviar reporte</button>
+        </div>
+      </form>
+    </article>
+  </main>
+</body>
+</html>

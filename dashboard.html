@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Sistema de Rescate</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <header class="barra-superior">
+    <div><strong>Sistema de Rescate</strong></div>
+    <nav class="navegacion">
+      <a href="dashboard.html" class="btn btn--primario">Dashboard</a>
+      <a href="reportar.html" class="btn btn--secundario">Reportar</a>
+      <a href="rescates.html" class="btn btn--secundario">Rescates</a>
+    </nav>
+  </header>
+
+  <main class="contenedor-principal">
+    <h1>Dashboard</h1>
+    <section class="grid-dashboard">
+      <article class="card">
+        <div class="card__cabecera">
+          <h2 class="card__titulo">Reportes activos</h2>
+          <span class="badge badge--alta">Alta</span>
+        </div>
+        <p class="card__meta">Actualizado hoy</p>
+        <p class="card__descripcion">Casos pendientes de atención inmediata en zona urbana y rural.</p>
+      </article>
+
+      <article class="card">
+        <div class="card__cabecera">
+          <h2 class="card__titulo">En seguimiento</h2>
+          <span class="badge badge--media">Media</span>
+        </div>
+        <p class="card__meta">Equipo de campo</p>
+        <p class="card__descripcion">Animales en evaluación veterinaria o traslado temporal.</p>
+      </article>
+
+      <article class="card">
+        <div class="card__cabecera">
+          <h2 class="card__titulo">Rescatados</h2>
+          <span class="badge badge--baja">Completado</span>
+        </div>
+        <p class="card__meta">Historial reciente</p>
+        <p class="card__descripcion">Casos atendidos y registrados satisfactoriamente en el sistema.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

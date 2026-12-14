@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rescates - Sistema de Rescate</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <header class="barra-superior">
+    <div><strong>Sistema de Rescate</strong></div>
+    <nav class="navegacion">
+      <a href="dashboard.html" class="btn btn--secundario">Dashboard</a>
+      <a href="reportar.html" class="btn btn--secundario">Reportar</a>
+      <a href="rescates.html" class="btn btn--primario">Rescates</a>
+    </nav>
+  </header>
+
+  <main class="contenedor-principal">
+    <h1>Listado de rescates</h1>
+    <section class="grid-rescates">
+      <article class="card">
+        <div class="card__cabecera">
+          <h2 class="card__titulo">Caso #01 - Canino herido</h2>
+          <span class="badge badge--alta">Urgente</span>
+        </div>
+        <p class="card__meta">Sector centro • Hoy</p>
+        <p class="card__descripcion">Requiere asistencia inmediata y traslado a centro veterinario.</p>
+        <button type="button" class="btn btn--primario">Ver detalle</button>
+      </article>
+
+      <article class="card">
+        <div class="card__cabecera">
+          <h2 class="card__titulo">Caso #02 - Felino en resguardo</h2>
+          <span class="badge badge--media">En proceso</span>
+        </div>
+        <p class="card__meta">Zona norte • Ayer</p>
+        <p class="card__descripcion">En observación temporal mientras se coordina adopción o hogar.</p>
+        <button type="button" class="btn btn--secundario">Ver detalle</button>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
